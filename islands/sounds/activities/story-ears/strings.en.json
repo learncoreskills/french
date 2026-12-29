@@ -1,0 +1,5 @@
+{
+  "label": "Story ears",
+  "description": "Answer a question about a heard story.",
+  "prompt": "Listen to the story, then answer."
+}

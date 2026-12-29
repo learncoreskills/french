@@ -1,0 +1,49 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Pull requests get read access only; no secret is given to a pull request from a fork.
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: subjects/french
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: subjects/french
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/app
+          path: app
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: "subjects/french/.nvmrc"
+      - name: Install app deps and refresh vendored core packages
+        run: |
+          npm install --prefix ../../app --no-audit --no-fund --prefer-offline
+          node scripts/refresh-vendor.mjs ../../app
+      - run: npm install --no-audit --no-fund --prefer-offline
+      - run: npm run typecheck && npm test && npm run build
+
+  deploy:
+    # The site is built and deployed as a whole by app's workflow; this only starts it.
+    name: Deploy the site
+    needs: quality
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start app's build and deploy
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+        run: gh workflow run ci-cd.yml --repo learncoreskills/app --ref main

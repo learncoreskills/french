@@ -1,0 +1,20 @@
+{
+  "id": "sound-spelling",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "french.skill.k-pho",
+    "french.skill.g1-pho",
+    "french.skill.g2-pho"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "🧩",
+  "defaults": {
+    "questionCount": 6
+  }
+}

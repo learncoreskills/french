@@ -1,0 +1,5 @@
+{
+  "label": "Clap the syllables",
+  "description": "Count the syllables of a word.",
+  "prompt": "How many syllables? {x}"
+}

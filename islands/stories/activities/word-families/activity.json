@@ -1,0 +1,20 @@
+{
+  "id": "word-families",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "french.skill.k-voc",
+    "french.skill.g1-voc",
+    "french.skill.g2-voc"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "🧺",
+  "defaults": {
+    "questionCount": 6
+  }
+}

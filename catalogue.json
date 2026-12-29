@@ -1,0 +1,214 @@
+{
+  "subjectId": "french",
+  "name": {
+    "en": "French",
+    "fr": "Français"
+  },
+  "intro": {
+    "en": "Early French: sounds, letters and stories.",
+    "fr": "Premiers pas en français : les sons, les lettres et les histoires."
+  },
+  "strands": [
+    {
+      "code": "SYL",
+      "island": "sounds",
+      "title": {
+        "en": "Syllables and rhymes",
+        "fr": "Syllabes et rimes"
+      },
+      "games": [
+        "syllable-count",
+        "rhyme-time"
+      ],
+      "levels": {
+        "K": [
+          "K.SYL.1",
+          "K.SYL.2"
+        ],
+        "G1": [
+          "G1.SYL.1"
+        ]
+      }
+    },
+    {
+      "code": "PHO",
+      "island": "sounds",
+      "title": {
+        "en": "Sounds and letters",
+        "fr": "Sons et lettres"
+      },
+      "games": [
+        "first-sound",
+        "sound-spelling"
+      ],
+      "levels": {
+        "K": [
+          "K.PHO.1"
+        ],
+        "G1": [
+          "G1.PHO.1"
+        ],
+        "G2": [
+          "G2.PHO.1"
+        ]
+      }
+    },
+    {
+      "code": "ORA",
+      "island": "sounds",
+      "title": {
+        "en": "Listening",
+        "fr": "Écouter et comprendre"
+      },
+      "games": [
+        "listen-and-find",
+        "story-ears"
+      ],
+      "levels": {
+        "K": [
+          "K.ORA.1"
+        ],
+        "G1": [
+          "G1.ORA.1"
+        ],
+        "G2": [
+          "G2.ORA.1"
+        ]
+      }
+    },
+    {
+      "code": "ALP",
+      "island": "letters",
+      "title": {
+        "en": "Alphabet",
+        "fr": "Alphabet"
+      },
+      "games": [
+        "letter-pairs",
+        "alphabet-line"
+      ],
+      "levels": {
+        "K": [
+          "K.ALP.1"
+        ],
+        "G1": [
+          "G1.ALP.1"
+        ],
+        "G2": [
+          "G2.ALP.1"
+        ]
+      }
+    },
+    {
+      "code": "LEC",
+      "island": "letters",
+      "title": {
+        "en": "Reading words",
+        "fr": "Lire des mots"
+      },
+      "games": [
+        "picture-word",
+        "word-spotter"
+      ],
+      "levels": {
+        "K": [
+          "K.LEC.1"
+        ],
+        "G1": [
+          "G1.LEC.1",
+          "G1.LEC.2"
+        ],
+        "G2": [
+          "G2.LEC.1"
+        ]
+      }
+    },
+    {
+      "code": "ORT",
+      "island": "letters",
+      "title": {
+        "en": "Spelling words",
+        "fr": "Écrire des mots"
+      },
+      "games": [
+        "spell-it",
+        "right-spelling"
+      ],
+      "levels": {
+        "G1": [
+          "G1.ORT.1"
+        ],
+        "G2": [
+          "G2.ORT.1",
+          "G2.ORT.2"
+        ]
+      }
+    },
+    {
+      "code": "VOC",
+      "island": "stories",
+      "title": {
+        "en": "Vocabulary",
+        "fr": "Vocabulaire"
+      },
+      "games": [
+        "word-families",
+        "word-friends"
+      ],
+      "levels": {
+        "K": [
+          "K.VOC.1"
+        ],
+        "G1": [
+          "G1.VOC.1"
+        ],
+        "G2": [
+          "G2.VOC.1"
+        ]
+      }
+    },
+    {
+      "code": "GRA",
+      "island": "stories",
+      "title": {
+        "en": "Grammar",
+        "fr": "Grammaire"
+      },
+      "games": [
+        "sentence-builder",
+        "grammar-gap"
+      ],
+      "levels": {
+        "G1": [
+          "G1.GRA.1",
+          "G1.GRA.2"
+        ],
+        "G2": [
+          "G2.GRA.1",
+          "G2.GRA.2"
+        ]
+      }
+    },
+    {
+      "code": "COM",
+      "island": "stories",
+      "title": {
+        "en": "Reading texts",
+        "fr": "Lire des textes"
+      },
+      "games": [
+        "read-and-see",
+        "reading-detective"
+      ],
+      "levels": {
+        "G1": [
+          "G1.COM.1"
+        ],
+        "G2": [
+          "G2.COM.1",
+          "G2.COM.2"
+        ]
+      }
+    }
+  ]
+}

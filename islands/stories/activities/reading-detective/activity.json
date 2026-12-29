@@ -1,0 +1,18 @@
+{
+  "id": "reading-detective",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "french.skill.g1-com",
+    "french.skill.g2-com"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🕵️",
+  "defaults": {
+    "questionCount": 6
+  }
+}

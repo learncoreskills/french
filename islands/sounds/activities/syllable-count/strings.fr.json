@@ -1,0 +1,5 @@
+{
+  "label": "Frappe les syllabes",
+  "description": "Compter les syllabes d'un mot.",
+  "prompt": "Combien de syllabes ? {x}"
+}

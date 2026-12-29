@@ -1,0 +1,5 @@
+{
+  "label": "Quelle orthographe ?",
+  "description": "Trouver le mot bien écrit.",
+  "prompt": "Lequel est bien écrit ? {x}"
+}

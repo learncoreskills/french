@@ -1,0 +1,5 @@
+{
+  "label": "Détective lecteur",
+  "description": "Lire un petit texte et répondre.",
+  "prompt": "{x}"
+}

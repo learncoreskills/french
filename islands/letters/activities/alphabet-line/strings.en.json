@@ -1,0 +1,5 @@
+{
+  "label": "Alphabet train",
+  "description": "Put letters or words in alphabetical order.",
+  "prompt": "Put them in ABC order {x}"
+}

@@ -1,0 +1,5 @@
+{
+  "label": "Build the word",
+  "description": "Put the letters in order.",
+  "prompt": "Build the word {x}"
+}

@@ -1,0 +1,5 @@
+{
+  "label": "Construis le mot",
+  "description": "Remettre les lettres dans l'ordre.",
+  "prompt": "Construis le mot {x}"
+}

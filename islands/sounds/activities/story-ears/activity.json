@@ -1,0 +1,20 @@
+{
+  "id": "story-ears",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "competencyIds": [
+    "french.skill.k-ora",
+    "french.skill.g1-ora",
+    "french.skill.g2-ora"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "📻",
+  "defaults": {
+    "questionCount": 6
+  }
+}

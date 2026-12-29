@@ -1,0 +1,5 @@
+{
+  "label": "Word partners",
+  "description": "Find opposites and related words.",
+  "prompt": "Find the partner: {x}"
+}

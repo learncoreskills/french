@@ -1,0 +1,5 @@
+{
+  "label": "Missing sound",
+  "description": "Choose the letters that make the sound.",
+  "prompt": "What is missing? {x}"
+}

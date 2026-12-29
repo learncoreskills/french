@@ -1,0 +1,5 @@
+{
+  "label": "Word baskets",
+  "description": "Sort words that belong together.",
+  "prompt": "Which one belongs? {x}"
+}

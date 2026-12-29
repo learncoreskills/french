@@ -1,0 +1,5 @@
+{
+  "label": "Les oreilles d'histoire",
+  "description": "Répondre à une question sur une histoire entendue.",
+  "prompt": "Écoute l'histoire, puis réponds."
+}

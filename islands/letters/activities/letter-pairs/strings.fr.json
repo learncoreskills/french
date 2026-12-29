@@ -1,0 +1,5 @@
+{
+  "label": "Les paires de lettres",
+  "description": "Associer les lettres et leurs formes.",
+  "prompt": "Laquelle va avec ? {x}"
+}

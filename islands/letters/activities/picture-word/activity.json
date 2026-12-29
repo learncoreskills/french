@@ -1,0 +1,20 @@
+{
+  "id": "picture-word",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "french.skill.k-lec",
+    "french.skill.g1-lec",
+    "french.skill.g2-lec"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "🖼️",
+  "defaults": {
+    "questionCount": 6
+  }
+}

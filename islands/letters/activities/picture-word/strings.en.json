@@ -1,0 +1,5 @@
+{
+  "label": "Read and match",
+  "description": "Read a word and find its picture.",
+  "prompt": "Read: {x}"
+}

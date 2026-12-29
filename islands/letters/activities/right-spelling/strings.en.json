@@ -1,0 +1,5 @@
+{
+  "label": "Which spelling?",
+  "description": "Find the word that is spelled right.",
+  "prompt": "Which is spelled right? {x}"
+}

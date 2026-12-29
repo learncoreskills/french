@@ -1,0 +1,5 @@
+{
+  "label": "Lis et vois",
+  "description": "Lire une phrase et trouver son image.",
+  "prompt": "Lis : {x}"
+}

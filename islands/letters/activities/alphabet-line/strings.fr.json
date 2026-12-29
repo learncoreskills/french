@@ -1,0 +1,5 @@
+{
+  "label": "Le train de l'alphabet",
+  "description": "Ranger des lettres ou des mots dans l'ordre alphabétique.",
+  "prompt": "Range dans l'ordre de l'alphabet {x}"
+}

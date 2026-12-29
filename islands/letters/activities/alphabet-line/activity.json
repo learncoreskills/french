@@ -1,0 +1,20 @@
+{
+  "id": "alphabet-line",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "competencyIds": [
+    "french.skill.k-alp",
+    "french.skill.g1-alp",
+    "french.skill.g2-alp"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "🚂",
+  "defaults": {
+    "questionCount": 6
+  }
+}

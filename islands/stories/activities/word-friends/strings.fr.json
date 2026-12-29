@@ -1,0 +1,5 @@
+{
+  "label": "Les mots liés",
+  "description": "Trouver les contraires et les mots proches.",
+  "prompt": "Trouve son partenaire : {x}"
+}

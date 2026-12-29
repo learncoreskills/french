@@ -1,0 +1,5 @@
+{
+  "label": "Word spotter",
+  "description": "Hear a word and spot how it is written.",
+  "prompt": "Listen. Which word is it?"
+}

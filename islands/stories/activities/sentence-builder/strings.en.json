@@ -1,0 +1,5 @@
+{
+  "label": "Sentence builder",
+  "description": "Put words in order to make a sentence.",
+  "prompt": "Build the sentence {x}"
+}

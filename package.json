@@ -1,0 +1,25 @@
+{
+  "name": "@learncoreskills/subject-french",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@learncoreskills/activity-kit": "file:./vendor/learncoreskills-activity-kit-0.1.0.tgz",
+    "@learncoreskills/competency-model": "file:./vendor/learncoreskills-competency-model-0.1.0.tgz",
+    "@learncoreskills/mastery-engine": "file:./vendor/learncoreskills-mastery-engine-0.1.0.tgz",
+    "@learncoreskills/plugin-engine": "file:./vendor/learncoreskills-plugin-engine-0.1.0.tgz",
+    "@learncoreskills/subject-contract": "file:./vendor/learncoreskills-subject-contract-0.1.0.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.0"
+  }
+}

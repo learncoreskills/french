@@ -1,0 +1,18 @@
+{
+  "id": "rhyme-time",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "competencyIds": [
+    "french.skill.k-syl",
+    "french.skill.g1-syl"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "🎵",
+  "defaults": {
+    "questionCount": 6
+  }
+}

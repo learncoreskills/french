@@ -1,0 +1,5 @@
+{
+  "label": "Letter pairs",
+  "description": "Match letters and their shapes.",
+  "prompt": "Which one goes with it? {x}"
+}

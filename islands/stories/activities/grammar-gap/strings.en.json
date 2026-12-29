@@ -1,0 +1,5 @@
+{
+  "label": "Fill the gap",
+  "description": "Choose the word that fits the sentence.",
+  "prompt": "{x}"
+}

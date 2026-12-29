@@ -1,0 +1,5 @@
+{
+  "label": "Les paniers de mots",
+  "description": "Regrouper les mots qui vont ensemble.",
+  "prompt": "Lequel va avec ? {x}"
+}
