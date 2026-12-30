@@ -18,10 +18,10 @@ jobs:
       run:
         working-directory: subjects/french
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: subjects/french
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: learncoreskills/app
           path: app
